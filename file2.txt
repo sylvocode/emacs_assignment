@@ -1,0 +1,2 @@
+This is file2.
+Learning Emacs window management.

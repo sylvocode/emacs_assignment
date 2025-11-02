@@ -1,0 +1,7 @@
+(setq inhibit-startup-message t)
+(global-display-line-numbers-mode t)
+(setq make-backup-files nil)
+(setq-default tab-width 4)
+(setq-default indent-tabs-mode nill)
+(global-set-key (kbd "<f2>")'save-buffer)
+(setq case-fold-search t)
